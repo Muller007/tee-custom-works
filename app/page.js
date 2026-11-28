@@ -42,7 +42,7 @@ export default function Home() {
   function submitEnquiry(event) {
     event.preventDefault();
     const message = [
-      'Hello Tee Custom Works, I would like to enquire about a project.',
+      'Hello Tee Custom Kitchens, I would like to enquire about a project.',
       '',
       `Name: ${form.name}`,
       `Phone: ${form.phone}`,
@@ -60,9 +60,9 @@ export default function Home() {
       </div>
 
       <header className="site-header">
-        <a className="brand" href="#home" aria-label="Tee Custom Works home">
-          <img src="/tee-logo.png" alt="" />
-          <span className="brand-copy"><strong>TEE</strong><small>CUSTOM WORKS</small></span>
+        <a className="brand" href="#home" aria-label="Tee Custom Kitchens home">
+          <img src="/tee-custom-kitchens-mark.svg" alt="" />
+          <span className="brand-copy"><strong>TEE</strong><small>CUSTOM KITCHENS</small></span>
         </a>
         <button className="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
           <span></span><span></span>
@@ -87,7 +87,7 @@ export default function Home() {
           <div className="hero-note"><span className="note-line"></span><span>DESIGNED WITH INTENTION. MADE WITH CARE.</span></div>
         </div>
         <div className="hero-visual">
-          <img className="hero-main-image" src="/kitchen-1.jpg" alt="Custom kitchen interior by Tee Custom Works" />
+          <img className="hero-main-image" src="/kitchen-1.jpg" alt="Custom kitchen interior by Tee Custom Kitchens" />
           <div className="hero-image-tag"><span>01 / 04</span><strong>Considered details.<br />Everyday living.</strong></div>
           <div className="hero-side-image"><img src="/bedroom-1.jpg" alt="Bespoke fitted bedroom cabinetry" /></div>
           <div className="vertical-caption">KITCHENS · WARDROBES · BUILT-INS</div>
@@ -175,7 +175,7 @@ export default function Home() {
         <div className="about-copy">
           <p className="eyebrow">A PERSONAL APPROACH</p>
           <h2>Thoughtful work.<br /><em>Personal spaces.</em></h2>
-          <p>At Tee Custom Works, we believe your home should work beautifully for you. We bring your ideas into focus through custom cabinetry and interior solutions shaped around your space, preferences and everyday life.</p>
+          <p>At Tee Custom Kitchens, we believe your home should work beautifully for you. We bring your ideas into focus through custom cabinetry and interior solutions shaped around your space, preferences and everyday life.</p>
           <p>Whether you’re planning a new kitchen, refreshing your bedroom storage or adding a custom feature, let’s create something that feels right at home.</p>
           <a className="text-link" href="#contact">Let’s talk about your project <ArrowUpRight /></a>
         </div>
@@ -206,13 +206,13 @@ export default function Home() {
       </section>
 
       <footer className="site-footer">
-        <a className="brand footer-brand" href="#home"><img src="/tee-logo.png" alt="" /><span className="brand-copy"><strong>TEE</strong><small>CUSTOM WORKS</small></span></a>
-        <p>Custom interiors, thoughtfully made.</p>
+        <a className="brand footer-brand" href="#home"><img src="/tee-custom-kitchens-mark.svg" alt="" /><span className="brand-copy"><strong>TEE</strong><small>CUSTOM KITCHENS</small></span></a>
+        <p>Custom kitchens and interiors, thoughtfully made.</p>
         <div className="footer-links"><a href="https://facebook.com/teecustomkitchens" target="_blank" rel="noreferrer">Facebook</a><a href="https://instagram.com/teecustomkitchens" target="_blank" rel="noreferrer">Instagram</a><a href="https://wa.me/27719577249" target="_blank" rel="noreferrer">WhatsApp</a></div>
-        <span className="copyright">© {new Date().getFullYear()} Tee Custom Works. All rights reserved.</span>
+        <span className="copyright">© {new Date().getFullYear()} Tee Custom Kitchens. All rights reserved.</span>
       </footer>
 
-      <a className="floating-whatsapp" href="https://wa.me/27719577249" target="_blank" rel="noreferrer" aria-label="Chat with Tee Custom Works on WhatsApp"><span>↗</span></a>
+      <a className="floating-whatsapp" href="https://wa.me/27719577249" target="_blank" rel="noreferrer" aria-label="Chat with Tee Custom Kitchens on WhatsApp"><span>↗</span></a>
     </main>
   );
 }
