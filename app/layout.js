@@ -1,10 +1,15 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Tee Custom Kitchens - Premium Kitchens & Wardrobes',
-  description: 'Bespoke custom kitchens, wardrobes, and built-ins crafted with timeless design and attention to detail.',
+  title: 'Tee Custom Works | Bespoke Kitchens, Wardrobes & Interiors',
+  description: 'Custom kitchens, fitted wardrobes, TV units and bespoke interior cabinetry. Thoughtful design and custom solutions made around your home.',
   icons: {
-    icon: '/favicon.ico',
+    icon: '/tee-logo.png',
+  },
+  openGraph: {
+    title: 'Tee Custom Works | Bespoke Interiors',
+    description: 'Custom kitchens, fitted wardrobes and thoughtful built-in pieces — made to fit your home and the way you live.',
+    type: 'website',
   },
 }
 
